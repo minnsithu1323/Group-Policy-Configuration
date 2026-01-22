@@ -79,18 +79,18 @@ This section demonstrates how **Group Policy Management** was used to configure 
 - Entered incorrect password **3 times**
 - Account was automatically locked as per policy
 
-<img src="https://imgur.com/T4C95BL.png" height="70%" width="70%"/>
+<img src="https://imgur.com/5mRiRTk.png" height="70%" width="70%"/>
 
 ---
 
 ### Step 10: Unlock User Account
 - Opened **Active Directory Users and Computers**
 - Located the locked user account
-- Opened **Properties**
+- Navigated to **Account** tab
 - Checked **Unlock account**
 - Applied the changes
 
-<img src="https://imgur.com/YOL2V7M.png" height="70%" width="70%"/>
+<img src="https://imgur.com/Et7USrZ.png" height="70%" width="70%"/>
 
 ---
 
@@ -98,6 +98,6 @@ This section demonstrates how **Group Policy Management** was used to configure 
 - Confirmed the user account was successfully unlocked
 - User was able to log in normally after unlock
 
-<img src="https://imgur.com/ew1F80y.png" height="70%" width="70%"/>
+<img src="https://imgur.com/02YagJQ.png" height="70%" width="70%"/>
 
 ---
